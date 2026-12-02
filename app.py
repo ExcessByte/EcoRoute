@@ -9,7 +9,7 @@ app = Flask(__name__)
 CORS(app)
 optimizer = RoadAwareOptimizer()
 
-DEPOT = {"lat": 10.374640, "lon": 76.307205, "name": "Collection Center"}
+DEPOT = {"lat": 10.374640, "lon": 75.307205, "name": "Collection Center"}
 
 def load_bins_from_json():
     with open('bins.json', 'r') as f:
